@@ -34,7 +34,7 @@ By default it is set to `false` and will chain SASS's source map to produce a va
 }
 ```
 
-You can use the `custom` property to set PostCSS's options, like so:
+You can use the `postcss.custom` property to set PostCSS's options, like so:
 
 ```js
 import esb from 'esbuild';
@@ -63,7 +63,7 @@ await esb.build(
 
 ## PostCSS plugins
 
-You can use the `plugins` property to chain plugins to PostCSS, like below:
+You can use the `postcss.plugins` property to chain plugins to PostCSS, like below:
 
 ```js
 import esb from 'esbuild';
