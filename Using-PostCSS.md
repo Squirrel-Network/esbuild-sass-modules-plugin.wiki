@@ -2,9 +2,6 @@
 
 To use PostCSS, you just need to set the configuration option `postcss.use` to `true`:
 
-import esb from 'esbuild';
-import sassModules from '@squirrelnetwork/esbuild-sass-modules-plugin';
-
 ```js
 import esb from 'esbuild';
 import sassModules from '@squirrelnetwork/esbuild-sass-modules-plugin';
