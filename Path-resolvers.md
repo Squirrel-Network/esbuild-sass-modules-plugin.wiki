@@ -1,4 +1,4 @@
-This plugin supports two kinds of resolvers:
+This plugin supports three kinds of resolvers:
 
 * Bundle
 * Inline
