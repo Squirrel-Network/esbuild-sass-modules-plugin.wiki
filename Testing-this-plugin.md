@@ -1,5 +1,7 @@
 ## Running the tests
 
+> Note: if you are developing tests, please move to the `testing` branch first and then merge it with the associated `feature/`
+
 We use [Jest](https://jestjs.io) test suites.
 
 However, since we're using Yarn, simply running `jest` may not work.
