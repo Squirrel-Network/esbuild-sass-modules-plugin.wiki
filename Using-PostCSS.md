@@ -76,9 +76,7 @@ await esb.build(
 		[ sassModules(
 			{ postcss:
 				{ use: true
-				, custom:
-					{ plugins: [ autoprefixer ]
-					}
+				, plugins: [ autoprefixer ]
 				}
 			}
 		)
