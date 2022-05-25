@@ -36,7 +36,7 @@ You can use the `postcss.custom` property to set PostCSS's options, like so:
 ```js
 import esb from 'esbuild';
 import sassModules from '@squirrelnetwork/esbuild-sass-modules-plugin';
-import MyParser from './MyParser.js';
+import autoprefixer from 'autoprefixer';
 
 await esb.build(
 	{ bundle: true
@@ -47,9 +47,7 @@ await esb.build(
 		[ sassModules(
 			{ postcss:
 				{ use: true
-				, custom:
-					{ parser: MyParser
-					}
+				, plugins: [ autoprefixer ]
 				}
 			}
 		)
