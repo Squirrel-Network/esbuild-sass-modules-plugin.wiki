@@ -1,4 +1,4 @@
-If you're using SASS <=1.63.4, you might see an error like this in your pipeline:
+If you're using SASS >=1.63.0 <1.63.4, you might see an error like this in your pipeline:
 
 ```
 (node:3040) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.
