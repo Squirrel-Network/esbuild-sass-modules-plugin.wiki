@@ -1,4 +1,4 @@
-If you see an error like this in your pipeline:
+If you're using SASS <=1.63.4, you might see an error like this in your pipeline:
 
 ```
 (node:3040) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.
@@ -22,4 +22,4 @@ Node.js v18.16.0
 
 This error is related to SASS, in particular to https://github.com/sass/dart-sass/issues/1995 which causes the module not to load correctly.
 
-We recommend using SASS version 1.62.1 and upgrading to version 1.0.8 of our esbuild plugin to work around the issue until the issue is solved.
+The issue has been fixed with SASS 1.63.4, but because they changed their module architecture, we recommend **upgrading to version 1.0.9** of our esbuild plugin.
